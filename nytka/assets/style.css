@@ -1,0 +1,124 @@
+/* Nytka site: linen, red thread and patches sewn on with a running stitch, as in the game. */
+@font-face { font-family: "Book"; src: url(book.woff) format("woff"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Book"; src: url(book-bold.woff) format("woff"); font-weight: 700; font-display: swap; }
+:root { --linen: #F3ECDD; --patch: #FBF7EE; --ink: #2A2224; --soft: #65564F; --red: #B5202B; --line: #D8CAB2; --font: Book, "Noto Serif", Georgia, serif; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; background: var(--linen); }
+body {
+  margin: 0; color: var(--ink); font: 18px/1.65 var(--font); overflow-wrap: break-word;
+  background: repeating-linear-gradient(0deg, #8a6a3a0d 0 1px, #0000 1px 4px), repeating-linear-gradient(90deg, #8a6a3a0d 0 1px, #0000 1px 4px), var(--linen);
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration-color: var(--red); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+a:hover { color: var(--red); }
+:focus-visible { outline: 3px solid #2F5C9C; outline-offset: 3px; border-radius: 6px; }
+.wrap { width: min(1100px, 100% - 40px); margin-inline: auto; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 12px; top: 12px; z-index: 9; padding: 8px 14px; background: var(--patch); }
+
+h1, h2, h3 { margin: 0; line-height: 1.15; text-wrap: balance; }
+h1 { font-size: clamp(2.3rem, 5.4vw, 3.9rem); letter-spacing: -.015em; }
+h2 { font-size: clamp(1.6rem, 3.4vw, 2.3rem); }
+h3 { font-size: 1.25rem; }
+p { margin: 0; }
+.lead { margin-top: 16px; max-width: 34em; font-size: 1.12rem; color: var(--soft); text-wrap: pretty; }
+main > section { padding: 76px 0 0; }
+
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 26px; padding: 18px 0; }
+.brand img { width: 150px; }
+.top nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.top nav a { padding: 10px 0; }
+
+/* The hoop that can be sewn in */
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 500px); gap: 50px; align-items: center; padding: 0 0 44px; }
+.soon { margin-top: 26px; font-weight: 700; color: var(--red); }
+.hoop { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
+.hoop canvas { display: block; width: 100%; height: auto; }
+.tell { min-height: 6.6em; text-align: center; }
+.rule { color: var(--soft); }
+.rule strong { color: var(--ink); }
+.say { font-weight: 700; }
+.border { height: 92px; background: url(border.webp) 50% 50% / auto 100% repeat-x; border-block: 5px solid var(--red); }
+
+/* The pattern over the whole window */
+.cloth { position: fixed; inset: 0; z-index: 20; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; max-width: none; max-height: none; background: none; overflow: hidden; }
+.cloth::backdrop { background: none; }
+.cloth canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.cloth div { position: absolute; left: 50%; bottom: 7vh; translate: -50% 0; display: flex; align-items: center; gap: 22px; padding: 14px 16px 14px 26px; border-radius: 16px; background: var(--patch); box-shadow: 0 6px 24px #2a222455; font-size: 1.3rem; font-weight: 700; white-space: nowrap; opacity: 0; visibility: hidden; transition: opacity .4s; }
+.cloth.done div { opacity: 1; visibility: visible; }
+
+.patch { position: relative; min-height: 50px; padding: 10px 22px; border: 0; border-radius: 12px; background: var(--patch); color: var(--ink); box-shadow: 0 2px 5px #2a222433; font: 700 1rem/1.3 var(--font); cursor: pointer; }
+.patch::after { content: ""; position: absolute; inset: 4px; border: 2px dashed var(--line); border-radius: 9px; pointer-events: none; }
+.patch:hover::after { border-color: var(--red); }
+.patch:active { transform: translateY(1px); box-shadow: 0 1px 2px #2a222433; }
+.patch.red, .patch[aria-pressed=true] { background: var(--red); color: #fff; }
+.patch.red::after, .patch[aria-pressed=true]::after { border-color: #ffffff80; }
+.patch.red:hover::after { border-color: #fff; }
+
+.regions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px 40px; margin: 40px 0 0; padding: 0; list-style: none; text-align: center; }
+.regions img { width: min(230px, 100%); margin: 0 auto 16px; border-radius: 50%; box-shadow: 0 8px 18px #2a222438; }
+.regions p { max-width: 19em; margin: 6px auto 0; color: var(--soft); line-height: 1.5; }
+
+.room { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: 64px; align-items: center; }
+.view { position: relative; overflow: hidden; border-radius: 22px; box-shadow: 0 12px 30px #2a222447; }
+.view img { width: 100%; }
+.view img + img { position: absolute; inset: 0; animation: come .7s both; }
+@keyframes come { from { opacity: 0; } }
+.patches { display: flex; flex-wrap: wrap; gap: 12px; margin: 30px 0 16px; }
+
+.more { display: grid; grid-template-columns: 1fr 1fr; gap: 0 60px; margin: 26px 0 0; }
+.more div { padding: 20px 0; border-top: 2px dashed var(--line); }
+.more dt { font-weight: 700; font-size: 1.16rem; }
+.more dd { margin: 4px 0 0; color: var(--soft); }
+footer { margin-top: 76px; }
+.bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 30px; padding: 26px 0 44px; }
+.bottom p, .text { overflow-wrap: anywhere; }
+
+/* Policy */
+.phead { padding: 28px 0 30px; }
+.phead h1 { font-size: clamp(1.7rem, 5vw, 3.1rem); }
+.phead time { white-space: nowrap; font-weight: 700; color: var(--ink); }
+.glance { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0 0 52px; padding: 22px 0; list-style: none; border-radius: 16px; background: var(--patch); box-shadow: 0 2px 6px #2a222426; outline: 2px dashed var(--line); outline-offset: -7px; }
+.glance li { padding: 4px 24px; }
+.glance strong { display: block; margin-bottom: 6px; line-height: 1.3; }
+.glance span { display: block; font-size: .95rem; line-height: 1.5; color: var(--soft); }
+.doc { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 56px; align-items: start; }
+.toc { position: sticky; top: 20px; max-height: calc(100vh - 40px); overflow-y: auto; }
+.toc ol { margin: 0; padding: 0; list-style: none; }
+.toc a { display: block; padding: 6px 0 6px 16px; border-left: 3px solid var(--line); color: var(--soft); text-decoration: none; line-height: 1.35; font-size: .97rem; }
+.toc a:hover { color: var(--ink); }
+.toc a[aria-current] { color: var(--ink); border-color: var(--red); font-weight: 700; }
+.toc summary { display: none; }
+.text { max-width: 710px; }
+.text section { padding: 0 0 38px; scroll-margin-top: 20px; }
+.text h2 { margin-bottom: 12px; font-size: 1.55rem; }
+.text h3 { margin: 24px 0 8px; font-size: 1.12rem; }
+.text p, .text ul, .text ol { margin: 0 0 14px; }
+.text ul, .text ol { padding-left: 22px; }
+.text li { margin: 6px 0; }
+.scroll { overflow-x: auto; margin: 18px 0; border: 2px solid var(--line); border-radius: 12px; background: var(--patch); }
+table { width: 100%; min-width: 600px; border-collapse: collapse; font-size: .95rem; line-height: 1.5; overflow-wrap: break-word; }
+th, td { padding: 12px 16px; text-align: left; vertical-align: top; }
+thead th { color: var(--red); }
+tbody tr { border-top: 2px dashed var(--line); }
+
+@media (max-width: 920px) {
+  .hero, .room { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .sew { width: 100%; max-width: 460px; margin: auto; }
+  .room .view { max-width: 420px; width: 100%; margin: auto; order: 2; }
+  .glance { grid-template-columns: 1fr 1fr; gap: 20px 0; }
+  .doc { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .toc { position: static; max-height: none; padding: 10px 18px; border: 2px solid var(--line); border-radius: 12px; }
+  .toc summary { display: list-item; padding: 6px 0; font-weight: 700; cursor: pointer; }
+}
+@media (max-width: 640px) {
+  .top nav { gap: 0 16px; font-size: .93rem; }
+  main > section { padding-top: 58px; }
+  .border { height: 64px; border-width: 4px; }
+  .regions { grid-template-columns: 1fr 1fr; gap: 32px 18px; }
+  .regions p { font-size: .97rem; }
+  .more, .glance { grid-template-columns: minmax(0, 1fr); }
+  .cloth div { gap: 14px; padding: 12px 12px 12px 20px; font-size: 1.1rem; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+@media print { .top nav, .toc { display: none; } .doc { display: block; } }

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nytka: гра-вишивка на один дотик для Android</title>
+<meta name="description" content="Nytka — аркада на один дотик для Android. Заганяйте голки в п'яльця, що обертаються, і вишивайте український орнамент кільце за кільцем, доки він не вкриє весь екран.">
+<meta name="theme-color" content="#F3ECDD">
+<link rel="alternate" hreflang="en" href="../index.html">
+<link rel="icon" href="../assets/icon.webp">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/patterns.js" defer></script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body class="index">
+<a class="skip" href="#main">Перейти до вмісту</a>
+<header class="wrap top">
+<a class="brand" href="index.html"><img src="../assets/logo.webp" width="360" height="125" alt="Nytka"></a>
+<nav><a href="policy.html">Політика конфіденційності</a><a href="../index.html" hreflang="en" lang="en">English</a></nav>
+</header>
+<main id="main">
+<div class="wrap hero">
+<div class="words">
+<h1>Голка, нитка й один дотик</h1>
+<p class="lead">П'яльця обертаються, а ви заганяєте в них голки. Кожна вишиває ще одне кільце українського орнаменту. Зачепите голку, що вже там, — і нитка порветься.</p>
+<p class="soon">Незабаром у Google Play для телефонів Android.</p>
+</div>
+<div class="sew" data-say="{&quot;names&quot;: [[&quot;Полісся&quot;, &quot;П'яльця обертаються рівно.&quot;], [&quot;Гуцульщина&quot;, &quot;П'яльця повертають назад. Стежте, коли сповільнюються.&quot;], [&quot;Київщина&quot;, &quot;П'яльця то біжать, то ледь повзуть.&quot;]], &quot;start&quot;: [&quot;Торкніться п'ялець, щоб увігнати голку.&quot;, &quot;Клацніть п'яльця або натисніть пробіл, щоб увігнати голку.&quot;], &quot;left&quot;: &quot;Лишилося голок: &quot;, &quot;snap&quot;: &quot;Нитка порвалася. Ще раз!&quot;, &quot;won&quot;: &quot;Вишито!&quot;, &quot;next&quot;: &quot;Наступний узор&quot;}">
+<button type="button" class="hoop" aria-label="Увігнати голку в п'яльця"><canvas width="1040" height="1240"></canvas></button>
+<noscript><img src="../assets/hoop_polissia.webp" width="400" height="400" alt=""></noscript>
+<div class="tell"><p class="rule"></p><p class="say" role="status"></p></div>
+</div>
+</div>
+<div class="border"></div>
+<section class="wrap"><h2>Шість регіонів, шість способів грати</h2><p class="lead">У кожного регіону свої нитки і своє правило. На вас чекають 120 узорів, намальованих для гри за мотивами цих країв.</p><ul class="regions"><li><img src="../assets/hoop_polissia.webp" width="400" height="400" alt="" loading="lazy"><h3>Полісся</h3><p>П'яльця обертаються рівно, і ви вчитеся відчувати мить.</p></li><li><img src="../assets/hoop_hutsul.webp" width="400" height="400" alt="" loading="lazy"><h3>Гуцульщина</h3><p>П'яльця повертають назад, коли ви цього не чекаєте.</p></li><li><img src="../assets/hoop_kyiv.webp" width="400" height="400" alt="" loading="lazy"><h3>Київщина</h3><p>То біжать, то ледь повзуть. Ловіть повільну мить.</p></li><li><img src="../assets/hoop_borshchiv.webp" width="400" height="400" alt="" loading="lazy"><h3>Борщівщина</h3><p>Голки мають кольори, і кожній місце лише у своїй частині п'ялець.</p></li><li><img src="../assets/hoop_poltava.webp" width="400" height="400" alt="" loading="lazy"><h3>Полтавщина</h3><p>Голки біліють, як нитка на полотні. Стежте за тінню.</p></li><li><img src="../assets/hoop_bukovyna.webp" width="400" height="400" alt="" loading="lazy"><h3>Буковина</h3><p>Зберіть усі намистинки, поки голки не скінчилися.</p></li></ul></section>
+<section class="wrap room" data-room="../assets/room_">
+<div class="view"><img src="../assets/room_winter_day.webp" width="720" height="1267" alt="Світлиця з гри: вишита фіранка на вікні, кіт спить на лаві, свічка і стіл із вишитою скатертиною" loading="lazy"></div>
+<div><h2>Світлиця, що наповнюється вишитим</h2><p class="lead">Вишите прикрашає світлицю: фіранки, скатертина, подушки, килим. Удень заглядає сонце, увечері горить свічка, а пора року за вікном іде за календарем.</p>
+<div class="patches" role="group" aria-label="Пора року за вікном"><button type="button" class="patch" data-season="winter" aria-pressed="true">Зима</button><button type="button" class="patch" data-season="spring" aria-pressed="false">Весна</button><button type="button" class="patch" data-season="summer" aria-pressed="false">Літо</button><button type="button" class="patch" data-season="autumn" aria-pressed="false">Осінь</button></div>
+<button type="button" class="patch red" data-light="Запалити свічку" data-out="Погасити свічку">Запалити свічку</button></div>
+</section>
+<section class="wrap"><h2>А ще</h2><dl class="more"><div><dt>Швидка гра</dt><dd>Рівні без кінця, де змішано правила вже пройдених регіонів.</dd></div><div><dt>Виклики</dt><dd>Дванадцять дуже важких рівнів на час і на власний рекорд.</dd></div><div><dt>Реклама лише за бажанням</dt><dd>За ролик можна зв'язати порвану нитку. Банерів і реклами між рівнями немає, а одна покупка вимикає рекламу назавжди.</dd></div><div><dt>Десять мов</dt><dd>Українська, англійська, німецька, іспанська, французька, польська, португальська, турецька, японська й корейська.</dd></div></dl></section>
+</main>
+<footer><div class="border"></div><div class="wrap bottom"><p>Є запитання, ідея чи знайшли помилку? <a href="mailto:alexvikhristyk%2Bnytka@gmail.com">alexvikhristyk+nytka@gmail.com</a></p><p><a href="policy.html">Політика конфіденційності</a></p></div></footer>
+</body>
+</html>
