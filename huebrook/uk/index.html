@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huebrook: логічна головоломка-розмальовка для Android</title>
+<meta name="description" content="Huebrook — логічна головоломка для Android. Дощ змив кольори маленького міста. Здогадайтеся зі спогадів мешканців, якого кольору було все навколо, і розфарбуйте місто знову.">
+<meta name="theme-color" content="#FCFAF6">
+<link rel="alternate" hreflang="en" href="../index.html">
+<link rel="icon" href="../assets/icon.webp">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body class="index">
+<a class="skip" href="#main">Перейти до вмісту</a>
+<header class="wrap top">
+<a class="brand" href="index.html" aria-label="Huebrook"><b aria-hidden="true"><span style="--c:#F0605A">H</span><span style="--c:#FFD04E">u</span><span style="--c:#5BA8EE">e</span><span style="--c:#74C168">b</span><span style="--c:#B184E2">r</span><span style="--c:#FF9A45">o</span><span style="--c:#F0605A">o</span><span style="--c:#FFD04E">k</span></b></a>
+<nav><a href="policy.html">Політика конфіденційності</a><a href="../index.html" hreflang="en" lang="en">English</a></nav>
+</header>
+<main id="main" class="wrap">
+<div class="hero">
+<div class="words">
+<h1>Місто, що загубило кольори</h1>
+<p class="lead">Дощ змив Huebrook добіла. Кожен мешканець пам'ятає лише трохи з того, як тут було. Складіть їхні спогади докупи й розфарбуйте місто знову.</p>
+<p class="soon">Незабаром у Google Play для телефонів Android.</p>
+</div>
+<div class="scene" data-color="../assets/scene_color.webp">
+<div class="sheet"><img src="../assets/scene_white.webp" width="860" height="1290" alt="Вулиця Пекарська, біла, поки ви її не розфарбуєте"><canvas aria-hidden="true"></canvas></div>
+<div class="under"><p>Торкніться вулиці або проведіть по ній, щоб розфарбувати.</p><button type="button" class="ink" data-paint="Розфарбувати все" data-rain="Змити">Розфарбувати все</button></div>
+</div>
+</div>
+<section class="try">
+<div class="cat"><img src="../assets/face_cat.webp" alt=""></div>
+<div><h2>Якого кольору був шарф?</h2><p class="lead">Кіт, пекар і ведмідь пам'ятають по одній речі. Прочитайте картки й виберіть фарбу.</p>
+<ul class="clues"><li><div class="clue" role="img" aria-label="Кіт: Шарф і фургон були однакового кольору"><img class="who" src="../assets/face_cat.webp" alt=""><span class="thumb"><img src="../assets/item_scarf.webp" alt=""></span><i class="same"></i><span class="thumb"><img src="../assets/item_van.webp" alt=""></span></div><p>Шарф і фургон були однакового кольору.</p></li><li><div class="clue" role="img" aria-label="Пекар: Фургон був не зелений"><img class="who" src="../assets/face_baker.webp" alt=""><span class="thumb"><img src="../assets/item_van.webp" alt=""></span><i class="not"></i></div><p>Фургон був не зелений.</p></li><li><div class="clue" role="img" aria-label="Ведмідь: Фургон і фартух були різних кольорів. Фартух червоний"><img class="who" src="../assets/face_bear.webp" alt=""><span class="thumb"><img src="../assets/item_van.webp" alt=""></span><i class="same differ"></i><span class="thumb" style="--c:#F0605A" ><img src="../assets/item_apron.webp" alt=""></span></div><p>Фургон і фартух були різних кольорів. Фартух червоний.</p></li></ul>
+<div class="pots"><button type="button" class="pot" style="--c:#F0605A" data-say="Ведмідь пам'ятає: фургон був не такий, як червоний фартух. А шарф такий самий, як фургон."><i></i>Червона</button><button type="button" class="pot" style="--c:#5BA8EE" data-say="Синій! Кіт прокинувся, і в грі зараз з'явилися б нові картки." data-right><i></i>Синя</button><button type="button" class="pot" style="--c:#74C168" data-say="Пекар пам'ятає: фургон був не зелений. А шарф такий самий, як фургон."><i></i>Зелена</button></div>
+<p class="say" role="status">Кіт чекає на свій шарф.</p></div>
+</section>
+<section><h2>Чотири місця, які треба розбудити</h2><p class="lead">Розфарбуйте всі сторінки одного місця, і місто виросте поруч.</p><ul class="places"><li><div class="place"><img src="../assets/town_street_white.webp" alt=""><img class="lit" src="../assets/town_street.webp" alt=""></div><h3>Вулиця Пекарська</h3><p>Тут чекають перші картки</p></li><li><div class="place"><img src="../assets/town_market_white.webp" alt=""><img class="lit" src="../assets/town_market.webp" alt=""></div><h3>Ринок</h3><p>Два кольори разом дають третій</p></li><li><div class="place"><img src="../assets/town_park_white.webp" alt=""><img class="lit" src="../assets/town_park.webp" alt=""></div><h3>Парк</h3><p>Важливо, що стояло лівіше</p></li><li><div class="place"><img src="../assets/town_harbor_white.webp" alt=""><img class="lit" src="../assets/town_harbor.webp" alt=""></div><h3>Гавань</h3><p>Єнот завжди бреше</p></li></ul></section>
+<section><h2>Як тут грають</h2><dl class="more"><div><dt>Ніколи не треба вгадувати</dt><dd>Кожна сторінка має одну відповідь, і картки завжди до неї ведуть.</dd></div><div><dt>Помилка просто стікає</dt><dd>Неправильна фарба стече. Життів і таймера немає.</dd></div><div><dt>Зрозуміло без слів</dt><dd>Картки — це картинки. Пояснення є десятьма мовами.</dd></div><div><dt>А потім усе ваше</dt><dd>Коли місце завершено, перефарбуйте його як завгодно й надішліть листівку.</dd></div></dl></section>
+</main>
+<footer class="wrap bottom"><p>Є запитання, ідея чи знайшли помилку? <a href="mailto:alexvikhristyk%2Bhuebrook@gmail.com">alexvikhristyk+huebrook@gmail.com</a></p><p><a href="policy.html">Політика конфіденційності</a></p></footer>
+</body>
+</html>
